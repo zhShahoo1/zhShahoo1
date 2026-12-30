@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zhShahoo1/zhShahoo1/main/banner.png" alt="Zakir Hussain Shahoo: software engineer, medical imaging" width="100%">
+  <img src="https://raw.githubusercontent.com/zhShahoo1/zhShahoo1/main/banner.png?v=2" alt="Zakir Hussain Shahoo: medical device software engineer" width="100%">
 </p>
 
-I am a biomedical engineer and software developer at [3SONIC](https://www.3sonic.com). I build software for medical imaging, mainly 3D/4D visualization and image segmentation.
+I am a medical device software engineer and health technology engineer at [3SONIC](https://www.3sonic.com). I build software for medical imaging, mainly 3D/4D visualization and image segmentation.
 
 <p>
   <a href="https://www.linkedin.com/in/zhshahoo">LinkedIn</a> &nbsp;·&nbsp;
