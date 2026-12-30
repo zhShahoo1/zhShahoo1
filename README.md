@@ -13,7 +13,7 @@ I am a biomedical engineer and software developer at [3SONIC](https://www.3sonic
 
 ### Focus
 
-| | |
+| Area | Details |
 |---|---|
 | **Building** | Tools for 3D/4D ultrasound visualization and medical image segmentation |
 | **Exploring** | WebGL optimization, volume rendering with Three.js, fast APIs with FastAPI and Flask |
